@@ -1,0 +1,26 @@
+# RED Summer 2027 — Development Journal
+
+## About Me
+I'm preparing for the CD PROJEKT RED Summer Internship 2027. I'm starting as a beginner and exploring different areas of game development to discover what I enjoy most.
+
+## Day 1 — December 17, 2026
+
+### What I did
+- Created my GitHub account.
+- Created my `RED-Summer-2027` repository.
+- Set up my Learning, Projects, and Portfolio folders.
+- Created this development journal.
+
+### What I learned
+I'm learning how to organize my work and build a portfolio that shows my progress.
+
+### What I struggled with
+I'm new to GitHub and file management, so I'm learning the basics step by step.
+
+### Next steps
+- Start learning programming fundamentals.
+- Explore game design.
+- Try building a simple game in Godot.
+
+### Notes
+This is the beginning of my journey into game development!
